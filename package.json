@@ -1,0 +1,17 @@
+{
+  "name": "com.floflyostertag.mobilestarterkit",
+  "version": "0.1.0",
+  "displayName": "Mobile Starter Kit",
+  "description": "Small building blocks for 2D mobile games: saves, swipes and menu actions.",
+  "unity": "2021.3",
+  "license": "MIT",
+  "author": { "name": "Florian", "url": "https://github.com/floflyostertag-hub" },
+  "dependencies": { "com.unity.ugui": "1.0.0" },
+  "samples": [
+    {
+      "displayName": "Demo",
+      "description": "Swipe to move a square. The swipe count is saved.",
+      "path": "Samples~/Demo"
+    }
+  ]
+}
