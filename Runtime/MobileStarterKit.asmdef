@@ -1,0 +1,6 @@
+{
+    "name": "MobileStarterKit",
+    "rootNamespace": "MobileStarterKit",
+    "references": ["UnityEngine.UI"],
+    "autoReferenced": true
+}
